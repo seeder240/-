@@ -20,7 +20,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-[#1F1E1C]">
+    <div className="min-h-screen flex flex-col bg-[#FBFCF8] text-[#253A2A]">
       <Header onOpenAdopt={() => handleOpenAdopt(null)} />
 
       <main className="flex-1">
