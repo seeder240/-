@@ -6,6 +6,8 @@ import { ResilientImage } from './ResilientImage';
 interface PetCatalogProps {
   onSelectPetForAdoption: (pet: Pet) => void;
   onOpenPetDetails: (pet: Pet) => void;
+  favoriteIds: string[];
+  onToggleFavorite: (pet: Pet) => void;
 }
 
 type SpeciesFilter = 'all' | PetSpecies;
